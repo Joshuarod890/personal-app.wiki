@@ -2,7 +2,7 @@
 
 [Functional Requirements Document](https://github.com/Joshuarod890/personal-app/wiki/Functional-Requirements-Document)
 
-[Non-Functional Requirements Document](https://github.com/Joshuarod890/personal-app/wiki/Non-functional-Requirements-Document-For-Personal-App)
+[Non-Functional Requirements Document](https://github.com/Joshuarod890/personal-app/wiki/Non-functional-Requirements-Document)
 
 [Use Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Use-Case-Diagram)
 
