@@ -1,4 +1,4 @@
-# Functional Requirements Personal App
+# Functional Requirements
 | ID | Requirement | Priority | Comment |
 |--- |---          |---       |---      |
 |1|A user should be able to sign up for an account|High|None|
