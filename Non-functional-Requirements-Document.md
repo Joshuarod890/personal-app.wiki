@@ -1,4 +1,4 @@
-# Non-functional Requirements For App
+# Non-functional Requirements
 | ID | Requirments | Priority | Comment |
 |--- |---          |---       |---      |
 |1|Application should be available on android and ios|Med|None|
