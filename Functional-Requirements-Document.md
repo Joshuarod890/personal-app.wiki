@@ -15,3 +15,5 @@
 |12|A user should be able to search recipies|High|None|
 |13|A user should be able to sort recipies|High|None|
 |14|A user should be able to ask help from support|High|None|
+|15|A user should be able to interact with friends|High|None|
+|16|A user should be able to post recipies|High|None|
