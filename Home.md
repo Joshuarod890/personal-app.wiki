@@ -4,6 +4,7 @@
 
 [Non-Functional Requirements Document](https://github.com/Joshuarod890/personal-app/wiki/Non-functional-Requirements-Document)
 
-[Use Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Use-Case-Diagram)
+[Use-Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Use-Case-Diagram)
 
+[Improved Use-Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Improved-Use-Case-Diagram)
 
