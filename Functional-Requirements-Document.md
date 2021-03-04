@@ -17,3 +17,5 @@
 |14|A user should be able to ask help from support|High|None|
 |15|A user should be able to interact with friends|High|None|
 |16|A user should be able to post recipies|High|None|
+|17|A user should be able to Login to Account|High|None|
+|18|A user should be able to Log Out Of Account|High|None|
