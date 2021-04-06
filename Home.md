@@ -10,6 +10,6 @@
 
 [Registration Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
 
-[Login Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
+[Login Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Login-Sequence-Diagram)
 
 [Post Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
