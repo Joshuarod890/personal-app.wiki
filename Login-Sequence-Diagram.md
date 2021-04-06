@@ -1,2 +1,2 @@
 <br clear="all">
-<img src="https://raw.githubusercontent.com/Joshuarod890/personal-app/main/pics/Login.png" width="50%">
+<img src="https://raw.githubusercontent.com/Joshuarod890/personal-app/main/pics/Login.png" width="70%">
