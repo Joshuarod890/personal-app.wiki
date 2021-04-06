@@ -8,3 +8,8 @@
 
 [Improved Use-Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Improved-Use-Case-Diagram)
 
+[Registration Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
+
+[Post Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
