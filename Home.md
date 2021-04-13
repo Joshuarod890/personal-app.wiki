@@ -25,3 +25,5 @@
 [Sort Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Sort-Recipe-Sequence-Diagram)
 
 [Search Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Search-Recipe-Sequence-Diagram)
+
+[Follow Friend Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Follow-Friend-Sequence-Diagram)
