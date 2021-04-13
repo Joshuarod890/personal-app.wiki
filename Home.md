@@ -18,7 +18,7 @@
 
 [Delete Saved Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Delete-Saved-Recipe-Sequence-Diagram)
 
-[]()
+[Interact With Friends Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Interact-With-Friends-Sequence-Diagram)
 
 [Save Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Save-Recipe-Sequence-Diagram)
 
