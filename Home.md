@@ -13,3 +13,5 @@
 [Login Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Login-Sequence-Diagram)
 
 [Post Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Post-Recipe-Sequence-Diagram)
+
+[Delete Account Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Delete-Account-Sequence-Diagram)
