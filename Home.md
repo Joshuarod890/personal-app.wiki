@@ -29,3 +29,5 @@
 [Follow Friend Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Follow-Friend-Sequence-Diagram)
 
 [Unfollow Friend Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Unfollow-Friend-Sequence-Diagram)
+
+[Share Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Share-Recipe-Sequence-Diagram)
