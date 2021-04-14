@@ -35,3 +35,5 @@
 [Review Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Review-Recipe-Sequence-Diagram)
 
 [Edit Draft Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Edit-Draft-Sequence-Diagram)
+
+[Create Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Create-Recipes-Sequence-Diagram)
