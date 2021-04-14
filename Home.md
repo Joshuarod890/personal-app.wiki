@@ -39,3 +39,5 @@
 [Create Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Create-Recipes-Sequence-Diagram)
 
 [Log Out Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Log-Out-Sequence-Diagram)
+
+[Download Recipe Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Download-Recipe-Sequence-Diagram)
