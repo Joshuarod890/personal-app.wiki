@@ -6,8 +6,6 @@
 
 [Use-Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Use-Case-Diagram)
 
-[Improved Use-Case Diagram](https://github.com/Joshuarod890/personal-app/wiki/Improved-Use-Case-Diagram)
-
 [Registration Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/Joshuarod890/personal-app/wiki/Login-Sequence-Diagram)
